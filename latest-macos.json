@@ -1,0 +1,15 @@
+{
+  "app_name": "Hermes Agent Launcher",
+  "platform": "macos",
+  "build_type": "unsigned",
+  "version": "0.8.1",
+  "published_at": "2026-04-10T13:32:29Z",
+  "release_url": "https://raw.githubusercontent.com/AmberGTP5/Hermes-Releases/main/Hermes-Agent-Launcher-unsigned.dmg",
+  "download_url": "https://raw.githubusercontent.com/AmberGTP5/Hermes-Releases/main/Hermes-Agent-Launcher-unsigned.dmg",
+  "notes": "Test update package from Hermes-Releases (unsigned build).",
+  "artifact": {
+    "file": "Hermes-Agent-Launcher-unsigned.dmg",
+    "sha256": "e8903ec6c7b0e3226bc21e1d475748d9a01df3b1bfb8ce515827e0ac3bafa997",
+    "download_url": "https://raw.githubusercontent.com/AmberGTP5/Hermes-Releases/main/Hermes-Agent-Launcher-unsigned.dmg"
+  }
+}
